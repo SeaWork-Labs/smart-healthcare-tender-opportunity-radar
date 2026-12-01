@@ -1,0 +1,19 @@
+display_name: "智慧医疗招投标商机雷达"
+display_name_en: "Smart Healthcare Tender Opportunity Radar"
+short_description: "发现智慧医疗与智慧医院信息化项目商机，核验建设范围、对接要求与验收条款"
+description: "查询智慧医疗、智慧医院与医疗卫生信息化项目的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖智慧医院整体建设、医院核心业务系统与集成平台、电子病历与临床专科系统、互联网医院与远程医疗、医疗健康大数据与医疗人工智能、智慧服务与智慧病房物联网、区域全民健康信息平台与医共体，以及数据中台与安全信创。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。"
+default_prompt: "使用 $smart-healthcare-tender-opportunity-radar 查找智慧医疗招投标商机，并依据公告核验建设范围与业务模块、需对接的系统与数据接口、评级或测评要求、部署方式与验收标准。"
+examples_zh:
+  - "查全国近30天智慧医疗与智慧医院建设项目招标公告，先看第1页。"
+  - "核验这份招标是否写明建设范围与业务模块、需对接的系统与数据接口、评级或测评要求、部署方式与验收标准。"
+  - "分析近6个月智慧医疗项目公告的地区分布，区分平台建设、运营与数据服务、运维与升级，说明样本范围与限制。"
+examples_en:
+  - "Find smart healthcare and smart hospital project tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the build scope and modules, systems and data interfaces to integrate, rating or assessment requirements, deployment model and acceptance criteria."
+  - "Analyze the regional distribution of smart healthcare tenders over the last six months, separating platform build, operations and data services, and maintenance or upgrade, and state the sample limits."
+interface:
+  display_name: "智慧医疗招投标商机雷达"
+  short_description: "发现智慧医疗与智慧医院信息化项目商机，核验建设范围、对接要求与验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $smart-healthcare-tender-opportunity-radar 查找并核验智慧医疗招投标商机。"
